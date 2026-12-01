@@ -15,7 +15,14 @@ def Run(br: BaseRobot):
     # dfd
 
     # Reset the tray initially to make sure it is in the right position
-   br.moveRightAttachmentMotorForMillis(millis=1000, speedPct=80)
+    br.driveForDistance(
+        distance=680,
+        speedPct=80,
+        then=Stop.BRAKE,
+        waiting=True,
+        accelerationPct=50,
+    )
+
 
 # Leave everything below here and don't type anything below this line
 # If running this program directly (not from the master program), this is
