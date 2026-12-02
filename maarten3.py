@@ -33,31 +33,31 @@ def Run(br: BaseRobot):
     )
 
     # Raise the tray to pick up the exploding seeds
-    br.moveLeftAttachmentMotorForMillis(millis=190, speedPct=100)
+    br.moveLeftAttachmentMotorForMillis(millis=180, speedPct=100)
 
     br.driveForDistance(
-        distance=-50, speedPct=80, then=Stop.NONE, waiting=True
+        distance=-50, speedPct=30, then=Stop.NONE, waiting=True
     )
 
     br.driveArcDist(
         radius=-280,
         dist=-152,
-        speedPct=80,
+        speedPct=30,
         then=Stop.BRAKE,
         waiting=True,
     )
-    br.moveLeftAttachmentMotorForMillis(millis=-160, speedPct=80)
+    br.moveLeftAttachmentMotorForMillis(millis=-150, speedPct=80)
     br.driveForDistance(
         distance=580,
         speedPct=50,
         then=Stop.BRAKE,
         waiting=True,
     )
-    br.moveRightAttachmentMotorForMillis(millis=1100, speedPct=120)
+    br.moveRightAttachmentMotorForMillis(millis=1000, speedPct=120)
     wait(300)
     br.moveLeftAttachmentMotorForMillis(millis=230, speedPct=-30)
     br.moveRightAttachmentMotorForMillis(
-        millis=1100, speedPct=-100, waiting=False
+        millis=1000, speedPct=-100, waiting=False
     )
     br.driveForDistance(
         distance=240, speedPct=80, then=Stop.BRAKE, waiting=True
@@ -67,17 +67,20 @@ def Run(br: BaseRobot):
         distance=-135, speedPct=80, then=Stop.BRAKE, waiting=True
     )
 
-    br.moveLeftAttachmentMotorForDegrees(degrees=-70, speedPct=30)
+    br.moveLeftAttachmentMotorForDegrees(degrees=-90, speedPct=30)
     br.driveForDistance(distance=30, speedPct=80, then=Stop.NONE, waiting=True)
     br.driveArcDist(
-        radius=200, dist=180, speedPct=80, then=Stop.NONE, waiting=True
+        radius=230, dist=140, speedPct=80, then=Stop.NONE, waiting=True
     )
     br.driveForDistance(
-        distance=600,
+        distance=300,
         speedPct=80,
-        then=Stop.BRAKE,
+        then=Stop.NONE,
         waiting=True,
         accelerationPct=80,
+    )
+    br.driveArcDist(
+        radius=-800, dist=400, speedPct=80, then=Stop.BRAKE, waiting=True
     )
 
 
