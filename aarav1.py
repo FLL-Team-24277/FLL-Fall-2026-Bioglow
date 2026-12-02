@@ -30,22 +30,8 @@ def Run(br: BaseRobot):
     # br.moveRightAttachmentMotorForDegrees(degrees=-95, speedPct=80)
     # br.driveForDistance(
     #     distance=-1000, speedPct=80, then=Stop.BRAKE, waiting=True
-    #
-    br.driveForDistance(
-        distance=590,
-        speedPct=90,
-        then=Stop.BRAKE,
-        waiting=True,
-        accelerationPct=90,
-    )
-    br.moveLeftAttachmentMotorForMillis(millis=600, speedPct=100)
-    br.driveForDistance(
-        distance=-745,
-        speedPct=100,
-        then=Stop.BRAKE,
-        waiting=True,
-        accelerationPct=90,
-    )
+    br.moveLeftAttachmentMotorForMillis(millis=6000, speedPct=80)
+
     # br.driveForDistance(``
     #     distance=135, speedPct=80, then=Stop.BRAKE, waiting=True
     # )
