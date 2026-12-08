@@ -14,7 +14,8 @@ def Run(br: BaseRobot):
 
     # dad
     br.moveRightAttachmentMotorForDegrees(
-        degrees=300, speedPct=100, accelerationPct=100
+        degrees=-100,
+        speedPct=100,
     )
 
 
@@ -28,4 +29,3 @@ def Run(br: BaseRobot):
 if __name__ == "__main__":
     br = BaseRobot()
     Run(br)
-0
