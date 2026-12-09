@@ -14,20 +14,40 @@ def Run(br: BaseRobot):
 
     # dad
     br.driveForDistance(
-        distance=100, speedPct=80, then=Stop.NONE, waiting=True
+        distance=100,
+        speedPct=90,
+        then=Stop.NONE,
+        waiting=True,
+        accelerationPct=75,
     )
 
     br.driveArcDist(
-        radius=1600, dist=350, speedPct=80, then=Stop.NONE, waiting=True
+        radius=1600,
+        dist=350,
+        speedPct=90,
+        then=Stop.NONE,
+        waiting=True,
+        accelerationPct=75,
     )
 
     br.driveArcDist(
-        radius=-1600, dist=350, speedPct=80, then=Stop.BRAKE, waiting=True
+        radius=-1600,
+        dist=320,
+        speedPct=85,
+        then=Stop.BRAKE,
+        waiting=True,
+        accelerationPct=70,
     )
 
-    br.moveRightAttachmentMotorForDegrees(
-        degrees=-150,
+    br.moveRightAttachmentMotorForMillis(millis=500, speedPct=-100)
+
+    br.driveArcDist(
+        radius=-700,
+        dist=-800,
         speedPct=100,
+        then=Stop.NONE,
+        waiting=True,
+        accelerationPct=100,
     )
 
 
