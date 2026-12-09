@@ -48,7 +48,7 @@ def Run(br: BaseRobot):
     #     accelerationPct=80,
     # )
 
-    br.moveRightAttachmentMotorForDegrees(degrees=60, speedPct=100)
+    br.moveRightAttachmentMotorForDegrees(degrees=70, speedPct=100)
     br.turnInPlace(angle=12, speedPct=90, accelerationPct=100)
     br.turnInPlace(angle=-12, speedPct=90, accelerationPct=100)
     # br.moveRightAttachmentMotorForDegrees(degrees=100, speedPct=100)
