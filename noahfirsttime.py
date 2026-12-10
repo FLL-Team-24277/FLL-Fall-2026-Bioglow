@@ -88,7 +88,7 @@ def Run(br: BaseRobot):
     #     distance=100, speedPct=80, then=Stop.NONE, waiting=True
     # )
     br.driveArcDist(
-        radius=-575, dist=450, speedPct=80, then=Stop.NONE, waiting=True
+        radius=-585, dist=450, speedPct=80, then=Stop.NONE, waiting=True
     )
     br.driveArcDist(
         radius=-200, dist=250, speedPct=80, then=Stop.NONE, waiting=True
