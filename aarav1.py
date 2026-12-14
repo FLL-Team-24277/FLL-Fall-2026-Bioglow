@@ -40,7 +40,7 @@ def Run(br: BaseRobot):
         waiting=True,
         accelerationPct=75,
     )
-    br.moveLeftAttachmentMotorForMillis(millis=1025, speedPct=40)
+    br.moveLeftAttachmentMotorForMillis(millis=1400, speedPct=40)
     br.driveForDistance(
         distance=-50, speedPct=80, then=Stop.BRAKE, waiting=True
     )
