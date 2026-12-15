@@ -39,7 +39,7 @@ def Run(br: BaseRobot):
         accelerationPct=70,
     )
 
-    br.moveRightAttachmentMotorForMillis(millis=500, speedPct=-100)
+    br.moveRightAttachmentMotorForMillis(millis=500, speedPct=100)
 
     br.driveArcDist(
         radius=-700,

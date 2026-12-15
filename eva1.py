@@ -9,15 +9,15 @@ from base_robot import *
 def Run(br: BaseRobot):
     # Wait until the team is ready and the robot is in its starting position.
     br.driveForDistance(
-        distance=290,
+        distance=400,
         speedPct=450,
         then=Stop.BRAKE,
         waiting=True,
-        accelerationPct=100,
+        accelerationPct=50,
     )
 
     br.driveForDistance(
-        distance=-400,
+        distance=-600,
         speedPct=600,
         then=Stop.BRAKE,
         waiting=True,
