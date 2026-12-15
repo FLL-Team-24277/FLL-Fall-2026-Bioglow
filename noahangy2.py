@@ -21,16 +21,16 @@ def Run(br: BaseRobot):
     #     radius=200, dist=-500, speedPct=80, then=Stop.BRAKE, waiting=True
     # )
     br.turnInPlace(angle=-80, speedPct=45, then=Stop.BRAKE, waiting=False)
-    br.moveLeftAttachmentMotorForDegrees(degrees=900, speedPct=80)
+    br.moveLeftAttachmentMotorForDegrees(degrees=2000, speedPct=100)
     br.driveForDistance(
         distance=230, speedPct=80, then=Stop.BRAKE, waiting=True
     )
 
     br.moveRightAttachmentMotorForDegrees(
-        degrees=370, speedPct=40, waiting=False
+        degrees=360, speedPct=40, waiting=False
     )
-    br.moveLeftAttachmentMotorForDegrees(degrees=-900, speedPct=80)
-    br.moveLeftAttachmentMotorForDegrees(degrees=750, speedPct=80)
+    br.moveLeftAttachmentMotorForDegrees(degrees=-1500, speedPct=80)
+    br.moveLeftAttachmentMotorForDegrees(degrees=1200, speedPct=80)
     br.moveRightAttachmentMotorForDegrees(degrees=-300, speedPct=40)
     br.driveForDistance(
         distance=-220, speedPct=80, then=Stop.BRAKE, waiting=True
