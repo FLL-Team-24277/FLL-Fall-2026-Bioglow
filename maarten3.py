@@ -13,6 +13,7 @@ def Run(br: BaseRobot):
     # It MUST be indented just like the lines below
 
     # Reset the tray initially to make sure it is in the right position
+    br.driveForMillis(millis=400, speedPct=-80, accelerationPct=50)
     br.moveLeftAttachmentMotorForMillis(millis=85, speedPct=100)
     br.driveArcDist(
         radius=158,
