@@ -33,7 +33,7 @@ def Run(br: BaseRobot):
     )
 
     # Raise the tray to pick up the exploding seeds
-    br.moveLeftAttachmentMotorForMillis(millis=180, speedPct=100)
+    br.moveLeftAttachmentMotorForMillis(millis=160, speedPct=100)
 
     br.driveForDistance(
         distance=-50, speedPct=30, then=Stop.NONE, waiting=True
@@ -46,7 +46,7 @@ def Run(br: BaseRobot):
         then=Stop.BRAKE,
         waiting=True,
     )
-    br.moveLeftAttachmentMotorForMillis(millis=-150, speedPct=80)
+    br.moveLeftAttachmentMotorForMillis(millis=-130, speedPct=80)
     br.driveForDistance(
         distance=580,
         speedPct=50,
@@ -67,10 +67,10 @@ def Run(br: BaseRobot):
         distance=-135, speedPct=80, then=Stop.BRAKE, waiting=True
     )
 
-    br.moveLeftAttachmentMotorForDegrees(degrees=-90, speedPct=30)
+    br.moveLeftAttachmentMotorForDegrees(degrees=-60, speedPct=30)
     br.driveForDistance(distance=30, speedPct=80, then=Stop.NONE, waiting=True)
     br.driveArcDist(
-        radius=230, dist=140, speedPct=80, then=Stop.NONE, waiting=True
+        radius=215, dist=140, speedPct=80, then=Stop.NONE, waiting=True
     )
     br.driveForDistance(
         distance=300,
