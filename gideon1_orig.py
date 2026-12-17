@@ -12,7 +12,7 @@ def Run(br: BaseRobot):
     # It MUST be indented just like the lines
     br.driveForMillis(-310, -30)
     br.driveArcDist(
-        radius=681, dist=770, speedPct=80, then=Stop.BRAKE, waiting=True
+        radius=651, dist=860, speedPct=80, then=Stop.BRAKE, waiting=True
     )
 
     # br.moveLeftAttachmentMotorForMillis(
@@ -20,9 +20,9 @@ def Run(br: BaseRobot):
     # )
     # br.turnInPlace(angle=-85, speedPct=12)
     br.driveArcDist(
-        radius=55, dist=-60, speedPct=85, then=Stop.BRAKE, waiting=True
+        radius=55, dist=-70, speedPct=85, then=Stop.BRAKE, waiting=True
     )
-    # br.driveForDistance(distance=-4, speedPct=80, then=Stop.NONE, waiting=True)
+    br.driveForDistance(distance=-4, speedPct=80, then=Stop.NONE, waiting=True)
     br.driveForDistance(
         distance=153, speedPct=25, then=Stop.BRAKE, waiting=True
     )
@@ -30,7 +30,7 @@ def Run(br: BaseRobot):
         millis=1100, speedPct=-100, waiting=True
     )
     br.driveForDistance(
-        distance=60, speedPct=40, then=Stop.BRAKE, waiting=True
+        distance=110, speedPct=40, then=Stop.BRAKE, waiting=True
     )
     # br.curve(
     #     radius=-40, angle=-45, speedPct=100, then=Stop.BRAKE, waiting=True
@@ -39,8 +39,8 @@ def Run(br: BaseRobot):
     #     distance=-180, speedPct=80, then=Stop.BRAKE, waiting=True
     # )
     br.driveArcDist(
-        radius=-475,
-        dist=-945,
+        radius=-758,
+        dist=-995,
         speedPct=80,
         then=Stop.BRAKE,
         waiting=True,
